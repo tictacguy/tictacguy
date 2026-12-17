@@ -8,4 +8,6 @@ If the problem is in one of my projects, report it in that project's repository:
 
 If it concerns this profile repository, use https://github.com/tictacguy/tictacguy/security/advisories/new.
 
+For my websites and for projects without a public repository (tommasobredariol.com, kith.software, spora.engineer, adoptera.tech, qurios.tech), use the same link.
+
 Tell me what you found, how to reproduce it and which version or commit you tested. I'll keep you updated in the advisory.
