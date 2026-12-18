@@ -6,7 +6,9 @@ CTO & full-stack developer. I build and ship products end to end, from the datab
 
 <a href="https://github.com/tictacguy/Code2Quest"><img src="https://raw.githubusercontent.com/tictacguy/Code2Quest/main/docs/images/title.png" alt="Code2Quest title screen: an island with a lighthouse at night and a column of rune light rising from the sea" width="720"></a>
 
-**[Code2Quest](https://github.com/tictacguy/Code2Quest)** is a turn-based fantasy RPG with pixel art, played in your browser or in your terminal. Pick a class, gather a party, explore a valley full of people who remember what you did, and fight your way through a sunken library of rune magic. Written in Rust: one command starts the game and opens it in your browser, served only to your own computer.
+**[Code2Quest](https://github.com/tictacguy/Code2Quest)** is a turn-based fantasy RPG with pixel art, played in your browser. Pick a class, gather a party, explore a valley full of people who remember what you did, and fight your way through a sunken library of rune magic. Written in Rust.
+
+**[Play it online](https://tictacguy.github.io/Code2Quest/)** in your browser, with nothing to install. To keep your saves, run it on your own computer.
 
 ### Open source
 - **[Embershard](https://github.com/tictacguy/Embershard)**: native LLM inference engine and chat app for macOS on Apple Silicon. Opens GGUF models itself, builds its own transformer graph on Metal and runs its own tokenizer. Download the .dmg from the latest release.
