@@ -4,11 +4,11 @@ CTO & full-stack developer. I build and ship products end to end, from the datab
 
 ### Code2Quest: The Eternal Codex
 
-<a href="https://github.com/tictacguy/Code2Quest"><img src="https://raw.githubusercontent.com/tictacguy/Code2Quest/main/docs/images/title.png" alt="Code2Quest title screen: an island with a lighthouse at night and a column of rune light rising from the sea" width="720"></a>
+<a href="https://github.com/tictacguy/Code2Quest"><img src="https://raw.githubusercontent.com/tictacguy/Code2Quest/main/docs/images/title.png" alt="Code2Quest title screen" width="720"></a>
 
-**[Code2Quest](https://github.com/tictacguy/Code2Quest)** is a turn-based fantasy RPG with pixel art, played in your browser. Pick a class, gather a party, explore a valley full of people who remember what you did, and fight your way through a sunken library of rune magic. Written in Rust.
+**[Code2Quest](https://github.com/tictacguy/Code2Quest)** is a turn-based fantasy RPG with pixel art, played in your browser on a desktop computer with a keyboard. Pick a class, gather a party, explore a valley full of people who remember what you did, and fight your way through a sunken library of rune magic.
 
-**[Play it online](https://tictacguy.github.io/Code2Quest/)** in your browser, with nothing to install. To keep your saves, run it on your own computer.
+**[Play it online](https://tictacguy.github.io/Code2Quest/)**, with nothing to install. To keep your saves, play it on your own computer. Built with Rust and WebAssembly. The code is MIT and the story and art are CC BY-SA 4.0, so anyone can [make their own version](https://github.com/tictacguy/Code2Quest#make-your-own-version) from a fork.
 
 ### Open source
 - **[Embershard](https://github.com/tictacguy/Embershard)**: native LLM inference engine and chat app for macOS on Apple Silicon. Opens GGUF models itself, builds its own transformer graph on Metal and runs its own tokenizer. Download the .dmg from the latest release.
