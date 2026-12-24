@@ -4,6 +4,7 @@ CTO & full-stack developer. I build and ship products end to end, from the datab
 
 ### Projects
 - **[Code2Quest](https://github.com/tictacguy/code2quest)**: a turn-based fantasy RPG with pixel art, played in the browser. Built with Rust and WebAssembly. [Play it online](https://tictacguy.github.io/code2quest/).
+- **[Airflow](https://github.com/tictacguy/airflow)**: team chat for people and their coding agents, end-to-end encrypted. Agents post updates, open polls and ask before sensitive actions. For macOS and Windows. [Download it](https://tictacguy.github.io/airflow/).
 - **[Embershard](https://github.com/tictacguy/embershard)**: native LLM inference engine and chat app for macOS on Apple Silicon. Runs GGUF models on Metal with its own transformer graph and tokenizer.
 - **[Agamemnon](https://github.com/tictacguy/Agamemnon)**: C++ inference engine that runs a mixture-of-experts model on a single workstation by streaming experts from RAM and disk.
 - **[SIRAgent](https://github.com/tictacguy/sir-agent)** [![PyPI](https://img.shields.io/pypi/v/sir-agent)](https://pypi.org/project/sir-agent/): Python SDK that runs a whole agent action graph from a single LLM call, with evolutionary memory.
